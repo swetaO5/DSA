@@ -150,6 +150,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0292-nim-game](https://github.com/swetaO5/DSA/tree/main/0292-nim-game/) | Easy |
 | [0326-power-of-three](https://github.com/swetaO5/DSA/tree/main/0326-power-of-three/) | Easy |
 | [0400-nth-digit](https://github.com/swetaO5/DSA/tree/main/0400-nth-digit/) | Medium |
+| [0593-valid-square](https://github.com/swetaO5/DSA/tree/main/0593-valid-square/) | Medium |
 | [0877-stone-game](https://github.com/swetaO5/DSA/tree/main/0877-stone-game/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/swetaO5/DSA/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 ## Combinatorics
@@ -419,4 +420,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0279-perfect-squares](https://github.com/swetaO5/DSA/tree/main/0279-perfect-squares/) | Medium |
+## Geometry
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0593-valid-square](https://github.com/swetaO5/DSA/tree/main/0593-valid-square/) | Medium |
 <!---LeetCode Topics End-->
