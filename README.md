@@ -74,6 +74,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0209-minimum-size-subarray-sum](https://github.com/swetaO5/DSA/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/swetaO5/DSA/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/swetaO5/DSA/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0367-valid-perfect-square](https://github.com/swetaO5/DSA/tree/main/0367-valid-perfect-square/) | Easy |
 | [0374-guess-number-higher-or-lower](https://github.com/swetaO5/DSA/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/swetaO5/DSA/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0400-nth-digit](https://github.com/swetaO5/DSA/tree/main/0400-nth-digit/) | Medium |
@@ -162,6 +163,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0279-perfect-squares](https://github.com/swetaO5/DSA/tree/main/0279-perfect-squares/) | Medium |
 | [0292-nim-game](https://github.com/swetaO5/DSA/tree/main/0292-nim-game/) | Easy |
 | [0326-power-of-three](https://github.com/swetaO5/DSA/tree/main/0326-power-of-three/) | Easy |
+| [0367-valid-perfect-square](https://github.com/swetaO5/DSA/tree/main/0367-valid-perfect-square/) | Easy |
 | [0400-nth-digit](https://github.com/swetaO5/DSA/tree/main/0400-nth-digit/) | Medium |
 | [0556-next-greater-element-iii](https://github.com/swetaO5/DSA/tree/main/0556-next-greater-element-iii/) | Medium |
 | [0593-valid-square](https://github.com/swetaO5/DSA/tree/main/0593-valid-square/) | Medium |
